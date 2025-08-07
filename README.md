@@ -2,7 +2,7 @@
 
 ## Live Site
 
-Check it out here: [**Minima**](https://minima.vercel.app/)
+Check it out here: [**Minima**](https://minimafootprint.vercel.app/)
 
 ## Created By
 
